@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá, eu sou a Milena 👋
 
-<!--
-**MilenaKozima/MilenaKozima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Projetista de instalações elétricas, formada em Engenharia (Elétrica, Eletrônica e Comunicações) pela UTFPR, e em transição para a área de dados.
 
-Here are some ideas to get you started:
+## Sobre mim
+- ⚡ Há 4 anos trabalho com projetos elétricos e comunicação com concessionárias de energia de todo o Brasil
+- 📋 Monto e organizo listas de materiais (BOM) de ar-condicionado, motos elétricas e energia solar
+- 📊 Gosto de transformar dados em informação que apoia decisões
+- 🌱 Estudando análise de dados, com foco em Python, SQL e Power BI
+- 🇺🇸 Inglês avançado
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Ferramentas
+Excel · Git · JavaScript · HTML/CSS
+
+## Projetos
+- **projeto12-tweteroo**: API em JavaScript inspirada no Twitter
+- **projeto13-batepapo-uol-api**: API de uma sala de bate-papo
+- **projeto3-driveneats** e **projeto4-parrots**: interfaces em HTML e CSS
+
+## Contato
+[LinkedIn][(https://www.linkedin.com/in/milena-kozima-50b040260/?locale=en-US)]
