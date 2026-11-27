@@ -5,7 +5,7 @@ Projetista de instalações elétricas, formada em Engenharia (Elétrica, Eletr�
 ## Sobre mim
 - ⚡ Há 4 anos trabalho com projetos elétricos e comunicação com concessionárias de energia de todo o Brasil
 - 📋 Monto e organizo listas de materiais (BOM) de ar-condicionado, motos elétricas e energia solar
-- 📊 Gosto de transformar dados bagunçados em informação que apoia decisões
+- 📊 Gosto de transformar dados em informação que apoia decisões
 - 🎓 Cursando pós-graduação em Modelagem de Dados, Data Warehouse e Administração de Banco de Dados
 - 🇺🇸 Inglês avançado
 
